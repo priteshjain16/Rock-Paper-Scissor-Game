@@ -33,6 +33,7 @@ h1{
 .img:hover{
     border: 10px solid #fb8500ff;
     transform: scale(1.2);
+    cursor: pointer;
 }
 .count{
     display: flex;
@@ -42,8 +43,9 @@ h1{
     height: 88px;
 }
 .style{
-    font-size: 2.2rem;
+    font-size: 2.5rem;
     color: var(--blue-green);
+    font-weight: bolder;
 }
 .message{
     height: 100px;
